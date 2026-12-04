@@ -57,20 +57,20 @@ section "Cloning device tree"
 
 clone_if_missing \
 https://github.com/numanmushtaq01/android_device_xiaomi_sm8150-common.git \
-lineage-23.2 \
+LOS-23.2 \
 device/xiaomi/sm8150-common
 
 
 section "Cloning vendor tree"
 
 clone_if_missing \
-https://github.com/numanmushtaq01/proprietary_vendor_xiaomi_raphael.git \
-lineage-23.2 \
+https://github.com/raphael-resources/proprietary_vendor_xiaomi_raphael.git \
+16.2 \
 vendor/xiaomi/raphael
 
 clone_if_missing \
-https://github.com/numanmushtaq01/proprietary_vendor_xiaomi_sm8150-common.git \
-lineage-23.2 \
+https://github.com/raphael-resources/proprietary_vendor_xiaomi_sm8150-common.git \ 
+16.2 \
 vendor/xiaomi/sm8150-common
 
 
@@ -82,7 +82,7 @@ divider
 
 clone_if_missing \
 https://github.com/numanmushtaq01/android_kernel_xiaomi_sm8150.git \
-16.ksun \
+16.2 \
 kernel/xiaomi/sm8150
 
 
@@ -98,10 +98,38 @@ https://github.com/crdroidandroid/android_hardware_xiaomi.git \
 hardware/xiaomi
 
 clone_if_missing \
-https://github.com/numanmushtaq01/hardware_dolby.git \
-16.dolby \
+https://github.com/oscaro-resources/hardware_dolby.git \
+lunaris-dolby \
 hardware/dolby
 
+
+# Lieca cam
+
+divider
+section "Cloning Lieca cam repos"
+divider
+
+clone_if_missing \
+https://github.com/raphael-resources/device_xiaomi_miuicamera.git \
+16.2 \
+device/xiaomi/miuicamera
+
+clone_if_missing \
+https://github.com/raphael-resources/vendor_xiaomi_miuicamera.git \
+17.0 \
+vendor/xiaomi/miuicamera
+
+
+# Bcr
+
+divider
+section "Cloning Bcr repo"
+divider
+
+#clone_if_missing \
+https://github.com/bulla0x/vendor_bcr.git \
+main \
+vendor/bcr
 
 # Done
 
